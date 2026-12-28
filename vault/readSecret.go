@@ -38,7 +38,7 @@ func (client *API) ReadSecret(path string) (map[string]any, error) {
 			return client.ReadSecret(strings.Join(pathWithData, "/"))
 
 		}
-		return nil, fmt.Errorf("no data recieved")
+		return nil, fmt.Errorf("no data received")
 	}
 
 	jsonBytes, err := json.Marshal(secretData)
